@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment - Death Seraph</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body{
+  background:#050505;
+  color:#eaeaea;
+}
+
+/* layout */
+.wrapper{
+  max-width:520px;
+  margin:30px auto;
+  padding:20px;
+}
+
+/* title */
+.title{
+  text-align:center;
+  font-size:26px;
+  font-weight:700;
+  color:#00f7ff;
+  text-shadow:
+    0 0 8px #00f7ff,
+    0 0 20px rgba(0,247,255,0.6);
+}
+
+.subtitle{
+  text-align:center;
+  margin:6px 0 25px;
+  color:#7efcff;
+}
+
+/* section */
+.section{
+  margin-bottom:30px;
+}
+
+.section h3{
+  font-size:18px;
+  margin-bottom:10px;
+  color:#00f7ff;
+  text-shadow:0 0 6px rgba(0,247,255,0.6);
+}
+
+/* QR */
+.qr-box{
+  background:#000;
+  padding:14px;
+  border-radius:8px;
+  text-align:center;
+  border:1px solid #00f7ff;
+  box-shadow:
+    0 0 15px rgba(0,247,255,0.6),
+    inset 0 0 20px rgba(0,247,255,0.15);
+}
+
+.qr-box img{
+  width:100%;
+  max-width:260px;
+  background:#fff;
+  padding:6px;
+}
+
+.desc{
+  font-size:13px;
+  margin-top:8px;
+  color:#8ffcff;
+}
+
+/* wallet */
+.wallet{
+  background:#070707;
+  padding:14px;
+  border-radius:8px;
+  margin-bottom:14px;
+  border:1px solid rgba(0,247,255,0.4);
+  box-shadow:0 0 15px rgba(0,247,255,0.25);
+}
+
+.wallet p{
+  font-size:14px;
+  line-height:1.5;
+}
+
+/* button */
+.wallet button{
+  margin-top:10px;
+  width:100%;
+  padding:9px;
+  border:none;
+  border-radius:6px;
+  background:#00f7ff;
+  color:#000;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:
+    0 0 12px rgba(0,247,255,0.9);
+}
+
+.wallet button:hover{
+  box-shadow:
+    0 0 20px rgba(0,247,255,1);
+}
+
+/* footer */
+footer{
+  text-align:center;
+  font-size:12px;
+  color:#5dfcff;
+  margin-top:35px;
+  opacity:0.8;
+}
+</style>
+
+<script>
+function salin(n){
+  navigator.clipboard.writeText(n);
+  alert("Nomor disalin");
+}
+</script>
+
+</head>
+<body>
+
+<div class="wrapper">
+
+  <div class="title">Death Seraph</div>
+  <div class="subtitle">Website Payment By Seraph</div>
+
+  <div class="section">
+    <h3>QRIS</h3>
+    <div class="qr-box">
+      <img src="https://files.catbox.moe/m3u0nz.jpg">
+    </div>
+    <div class="desc">Scan QRIS di atas untuk melakukan pembayaran</div>
+  </div>
+
+  <div class="section">
+    <h3>E-Wallet</h3>
+
+    <div class="wallet">
+      <p>DANA<br>0895704243102<br>a/n D****</p>
+      <button onclick="salin('0895704243102')">SALIN</button>
+    </div>
+
+    <div class="wallet">
+      <p>GoPay<br>Dana Aja!<br>a/n D****</p>
+      <button onclick="salin('0895704243102')">SALIN</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2024-2026 Death Seraph
+  </footer>
+
+</div>
+
+</body>
+</html>
